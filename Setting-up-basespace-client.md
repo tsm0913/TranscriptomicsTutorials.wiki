@@ -14,8 +14,10 @@ mkdir /STANDARDPATH/$experimentID;
 unset experimentID;
 ```
 
+
 4. List the projects stored in basespace:
 ```
 bs list projects;
 ```
 _The command will output a table like the one shown. Copy the ID for the project for which you want to pull data_.
+![Uploading Screenshot 2024-02-26 at 10.26.31.png…]()
