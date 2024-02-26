@@ -1,6 +1,6 @@
 ## Getting off the ground
 1. [Download and set up basespace client.](https://developer.basespace.illumina.com/docs/content/documentation/cli/cli-overview) `(net)`
-2. Download STAR `(net)`
+2. [Download STAR.](https://github.com/tsm0913/TranscriptomicsTutorials/wiki/Download-STAR) `(net)`
 3. [Obtain + create a reference genome for alignment.](https://github.com/tsm0913/TranscriptomicsTutorials/wiki/Obtain-and-create-a-reference-genome-for-alignment-with-STAR) `(net + terminal)`
 
 ## Analyzing your sequencing run
