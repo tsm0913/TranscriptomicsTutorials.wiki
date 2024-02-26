@@ -10,6 +10,7 @@
 2. Create a directory for these files and save them there. 
 * Paste the full directory path in response to the first prompt. 
 * In response to the second prompt, type the length of the reads from your sequencing run. 
+
 _STAR will then create a reference genome appropriate for your sequencing run._
 ```
 read -p "What is the genome path? " genomePath
