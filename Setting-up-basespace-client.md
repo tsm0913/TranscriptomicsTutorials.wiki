@@ -4,7 +4,7 @@ _The following steps are all done in the terminal_
 
 2. Run authentication to allow basespace cli to access your basespace account:
 ```
-basespace_cli_v2 auth
+bs auth
 ```
 
 3. Define your experiment name and create a directory for it
