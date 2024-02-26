@@ -7,4 +7,6 @@
 >[gtf_link](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M34/gencode.vM34.primary_assembly.annotation.gtf.gz)
 >[fasta_link](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M34/GRCm39.primary_assembly.genome.fa.gz)
 
-2. 
+2. Create a directory for these files and save them there.
+
+3.
