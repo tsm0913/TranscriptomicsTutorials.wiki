@@ -7,10 +7,14 @@
 >[gtf_link](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M34/gencode.vM34.primary_assembly.annotation.gtf.gz)
 >[fasta_link](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M34/GRCm39.primary_assembly.genome.fa.gz)
 
-2. Create a directory for these files and save them there. Paste the full directory in response to the following prompt:
+2. Create a directory for these files and save them there. Paste the full directory in response to the first prompt. In response to the second prompt, type the length of the reads from your sequencing run.
 ```
 read -p "What is the genome path? " genomePath
 cd genomePath;
+read "?How long were your sequencing read repeats? " readlength;
+overhang_length="$(($readlength-1))";
+STAR --runThreadN 16 --runMode genomeGenerate --genomeDir $(pwd)/index_overhang$overhang_length/ --genomeFastaFiles *.fa --sjdbGTFfile *.gtf --sjdbOverhang $overhang_length --limitGenomeGenerateRAM 46262474337;
+
 ```
 
 3. 
