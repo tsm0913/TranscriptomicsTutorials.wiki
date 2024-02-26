@@ -1,5 +1,3 @@
-# Analysis workflow
-
 ## Getting off the ground
 1. Download and set up basespace client `(net)`
 2. Download STAR `(net)`
