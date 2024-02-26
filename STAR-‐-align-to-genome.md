@@ -3,7 +3,7 @@ Copy-paste the code, respond to the prompts, and STAR will run.
 ```
 read "?What is the data directory? This should be a directory which contains multiple subdirectories (one or two per sample) which in turn contain .fastq.gz files." dataDir;
 read "?What is the desired output directory? " outputDir;
-read "?What is the path to the directory containing your STAR-created reference genome? " $genomeDir;
+read "?What is the path to the directory containing your STAR-created reference genome? " genomeDir;
 datestr=$(date +"%Y_%m%d");
 for subdir in $dataDir/*; do
 echo '\n'
