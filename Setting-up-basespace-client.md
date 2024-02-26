@@ -2,6 +2,6 @@
 
 2. Run authentication to allow basespace cli to access your basespace account:
 
-`basespace_cli_v2 auth`
+```basespace_cli_v2 auth```
 
 3.
