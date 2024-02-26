@@ -1,0 +1,1 @@
+1. [Download STAR.](https://github.com/alexdobin/STAR)
