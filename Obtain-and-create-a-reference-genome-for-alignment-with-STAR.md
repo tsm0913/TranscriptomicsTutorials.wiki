@@ -7,6 +7,10 @@
 >[gtf_link](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M34/gencode.vM34.primary_assembly.annotation.gtf.gz)
 >[fasta_link](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M34/GRCm39.primary_assembly.genome.fa.gz)
 
-2. Create a directory for these files and save them there.
+2. Create a directory for these files and save them there. Paste the full directory in response to the following prompt:
+```
+read -p "What is the genome path? " genomePath
+cd genomePath;
+```
 
-3.
+3. 
