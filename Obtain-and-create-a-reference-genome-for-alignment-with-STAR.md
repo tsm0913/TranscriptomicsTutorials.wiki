@@ -16,5 +16,3 @@ overhang_length="$(($readlength-1))";
 STAR --runThreadN 16 --runMode genomeGenerate --genomeDir $(pwd)/index_overhang$overhang_length/ --genomeFastaFiles *.fa --sjdbGTFfile *.gtf --sjdbOverhang $overhang_length --limitGenomeGenerateRAM 46262474337;
 
 ```
-
-3. 
