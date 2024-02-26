@@ -21,7 +21,7 @@ bs list projects;
 _The command will output a table like the one shown._
 ![Uploading Screenshot 2024-02-26 at 10.26.31.png…]()
 
-5. Copy the ID from the project for which you want to pull data and paste it as the response to the following code. After you respond, the project download will begin
+5. Copy the ID from the project for which you want to pull data and paste it as the response to the following code. After you respond, the download of BCL-DRAGEN-demultiplexed FASTQ files will begin.
 ```
 read -p "What is the Illumina project ID? " projectID
 basespace_cli_v2 download project --id $projectID -o /media/storageC/tibby_aphrodite/seqData/$experimentID;
