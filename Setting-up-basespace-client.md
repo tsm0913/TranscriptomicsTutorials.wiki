@@ -7,7 +7,14 @@ _The following steps are all done in the terminal_
 basespace_cli_v2 auth
 ```
 
-3. Define your experiment name:
+3. Define your experiment name and create a directory for it
 ```
 read -p "What is the sequencing project name? " experimentID
+mkdir /STANDARDPATH/$experimentID;
+unset experimentID;
+```
+
+4. List the projects stored in basespace:
+```
+bs list projects
 ```
