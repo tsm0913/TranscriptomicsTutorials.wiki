@@ -7,7 +7,7 @@
 >[gtf_link](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M34/gencode.vM34.primary_assembly.annotation.gtf.gz)
 >[fasta_link](https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_mouse/release_M34/GRCm39.primary_assembly.genome.fa.gz)
 
-2. Create a directory for these files and save them there. Paste the full directory in response to the first prompt. In response to the second prompt, type the length of the reads from your sequencing run. STAR will then create a reference genome.
+2. Create a directory for these files and save them there. Paste the full directory in response to the first prompt. In response to the second prompt, type the length of the reads from your sequencing run. STAR will then create a reference genome appropriate for your sequencing run.
 ```
 read -p "What is the genome path? " genomePath
 cd genomePath;
