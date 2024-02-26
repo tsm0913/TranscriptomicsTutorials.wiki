@@ -1,12 +1,12 @@
 # Analysis workflow
 
 ## Getting off the ground
-1. Download and set up basespace client `(_internet_)`
-2. Download STAR
-3. Create/obtain a reference genome for alignment
+1. Download and set up basespace client `(net)`
+2. Download STAR `(net)`
+3. Create/obtain a reference genome for alignment `(net + terminal)`
 4. 
 
 ## Analyzing your sequencing run
-1. Obtain data from basespace
-2. Align your data to STAR-generated reference genome.
-3. Count the reads with HTSeq and pool the data into 
+1. Obtain data from basespace `(terminal)`
+2. Align your data to STAR-generated reference genome. `(terminal)`
+3. Count the reads with HTSeq and pool the data into. `(iPython)`
