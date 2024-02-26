@@ -19,5 +19,10 @@ unset experimentID;
 ```
 bs list projects;
 ```
-_The command will output a table like the one shown. Copy the ID for the project for which you want to pull data_.
+_The command will output a table like the one shown._
 ![Uploading Screenshot 2024-02-26 at 10.26.31.png…]()
+
+5. Copy the ID from the project for which you want to pull data and paste it as the response to the following code.
+```
+read -p "What is the Illumina project ID? " projectID
+```
