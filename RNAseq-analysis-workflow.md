@@ -10,3 +10,4 @@
 1. Obtain data from basespace `(terminal)`
 2. Align your data to STAR-generated reference genome. `(terminal)`
 3. Count the reads with HTSeq and pool the data into. `(iPython)`
+4. Analyze differential expression. `(iPython)`
